@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ajouter un produit</title>
+  <link rel="stylesheet" href="sample2.css" />
+</head>
+<body>
+
+<header class="navbar">
+
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <!-- LOGO IMAGE -->
+    <a href="#" class="logo">
+      <img src="kid cycle image.png" alt="KidCycle logo">
+    </a>
+
+
+    <nav class="nav-links">
+      <a href="#">Acheter maintenant</a>
+      <a href="#">Nouveautés</a>
+      <a href="#">Vente</a>
+      <a href="#">Mes produits</a>
+    </nav>
+  </div>
+
+
+  <!-- RIGHT -->
+  <div class="nav-right">
+
+
+    <!-- CLICKABLE CART -->
+    <a href="#" class="cart">
+      🛒 <span>Mon Panier</span>
+    </a>
+
+
+    <button class="icon-btn">♡</button>
+    <button class="icon-btn">👤</button>
+   
+
+
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <button class="search-btn">🔍</button>
+    </div>
+  </div>
+
+
+</header>
+
+
+<main class="container">
+  <div class="card">
+
+    <!-- LEFT FORM -->
+    <!-- LEFT FORM -->
+<div class="form">
+  <h3>Détails du produit</h3>
+
+  <label>ID</label>
+  <input type="text" value="#P-02468" disabled />
+
+  <label>Titre *</label>
+  <input type="text" placeholder="Titre" />
+
+  <label>État *</label>
+  <div class="radio-group">
+    <label><input type="radio" name="etat" /> Neuf</label>
+    <label><input type="radio" name="etat" checked /> Occasion</label>
+  </div>
+
+  <label>Genre *</label>
+  <select>
+    <option value="">Choisir le genre</option>
+    <option value="male">Garçon (Male)</option>
+    <option value="female">Fille (Female)</option>
+  </select>
+
+  <label>Taille *</label>
+  <select>
+    <option value="">Choisir la taille</option>
+    <option>0–3 mois</option>
+    <option>3–6 mois</option>
+    <option>6–12 mois</option>
+  </select>
+
+  <label>Description *</label>
+  <textarea placeholder="Description" maxlength="200"></textarea>
+</div>
+
+<!-- RIGHT PHOTOS -->
+<div class="photos">
+  <h3>Photos *</h3>
+
+  <div class="photo-grid">
+
+    <!-- CLICKABLE UPLOADER -->
+    <label class="upload">
+      ⬆
+      <span>File uploader<br>jpg / png</span>
+      <input type="file" accept="image/png, image/jpeg" multiple hidden>
+    </label>
+
+    <div class="photo"></div>
+    <div class="photo"></div>
+    <div class="photo"></div>
+    <div class="photo"></div>
+    <div class="photo"></div>
+  </div>
+
+  <button class="publish">Publier →</button>
+</div>
+
+  </div>
+</main>
+
+</body>
+</html>
